@@ -520,7 +520,8 @@ export const MY_EXPERIENCE = {
 
         {
             title: 'React/Next.js Developer (Intern)',
-            duration: '25 August 2025 - 31 December 2025',
+            // duration: '25 August 2025 - 31 December 2025',
+            duration: '29 October 2025 - 31 December 2025',
             responsibilities: [
                 'Built product discovery, category-based browsing, cart, and wishlist features for a Beauty Products store, simplifying the shopping experience.',
                 'Implemented MFA, magic-link authentication, RBAC, and secure session management within a microservices architecture, strengthening identity protection and providing scalable access control across distributed services.',
@@ -533,7 +534,7 @@ export const MY_EXPERIENCE = {
 
 export const MY_STATS = [
     {
-        value: '10 months',
+        value: '8 months',
         label: 'Industry Experience',
     },
     {
