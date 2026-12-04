@@ -509,7 +509,7 @@ export const MY_EXPERIENCE = {
     roles: [
         {
             title: 'Junior React/Next.js Developer',
-            duration: '9 June 2026 - 9 November 2026',
+            duration: '30 May 2026 - 30 October 2026',
             responsibilities: [
                 'Contributed to an HRM SaaS platform by implementing recruitment and applicant-tracking workflows for job postings, resume review, candidate communication, interviews, and hiring decisions, streamlining the end-to-end recruitment process.',
                 'Implemented appointment-booking and consultation-scheduling features for a Doctor Appointment platform, helping patients arrange consultations more efficiently while keeping appointment workflows organized for healthcare providers.',
@@ -521,7 +521,7 @@ export const MY_EXPERIENCE = {
         {
             title: 'React/Next.js Developer (Intern)',
             // duration: '25 August 2025 - 31 December 2025',
-            duration: '9 February 2026 - 8 June 2026',
+            duration: '29 January 2026 - 29 May 2026',
             responsibilities: [
                 'Built product discovery, category-based browsing, cart, and wishlist features for a Beauty Products store, simplifying the shopping experience.',
                 'Implemented MFA, magic-link authentication, RBAC, and secure session management within a microservices architecture, strengthening identity protection and providing scalable access control across distributed services.',
