@@ -511,10 +511,9 @@ export const MY_EXPERIENCE = {
             title: 'Junior React/Next.js Developer',
             duration: '30 May 2026 - 30 October 2026',
             responsibilities: [
-                'Contributed to an HRM SaaS platform by implementing recruitment and applicant-tracking workflows for job postings, resume review, candidate communication, interviews, and hiring decisions, streamlining the end-to-end recruitment process.',
-                'Implemented appointment-booking and consultation-scheduling features for a Doctor Appointment platform, helping patients arrange consultations more efficiently while keeping appointment workflows organized for healthcare providers.',
-                'Designed and integrated visual table management, table-based order handling, and sales reporting within a Restaurant POS & Management System, enabling staff to monitor table status, manage orders efficiently, and gain clearer visibility into restaurant performance.',
-                'Worked closely with cross-functional teams to deliver maintainable, production-ready software while ensuring scalability, reliability, and an excellent user experience.',
+                'Contributed to an HRM SaaS platform by implementing recruitment and applicant-tracking workflows covering job postings, resume reviews, candidate communication, interviews, and hiring decisions, streamlining the recruitment process.',
+                'Built product discovery, category-based browsing, cart, and wishlist features for a Beauty Products e-commerce platform, improving the shopping experience.',
+                'Implemented MFA, magic-link authentication, RBAC, and secure session management within a microservices architecture, strengthening identity protection and enabling scalable access control across distributed services.',
             ],
         },
 
@@ -523,10 +522,9 @@ export const MY_EXPERIENCE = {
             // duration: '25 August 2025 - 31 December 2025',
             duration: '29 January 2026 - 29 May 2026',
             responsibilities: [
-                'Built product discovery, category-based browsing, cart, and wishlist features for a Beauty Products store, simplifying the shopping experience.',
-                'Implemented MFA, magic-link authentication, RBAC, and secure session management within a microservices architecture, strengthening identity protection and providing scalable access control across distributed services.',
-                'Improved the UI, responsiveness, and overall user experience of the Fusobotics website, delivering a more polished and user-friendly web experience.',
-                'Learned and applied modern software engineering practices, including component-based architecture, performance optimization, version control, and collaborative Agile development.',
+                'Developed table management, order handling, and sales reporting features for a Restaurant POS & Management System, improving operational visibility.',
+                'Implemented appointment-booking and consultation-scheduling features for a Doctor Appointment platform, helping patients arrange consultations more efficiently while keeping appointment workflows organized for healthcare providers.',
+                'Improved the UI, responsiveness, and overall user experience of the Fusobotics website, delivering a polished and user-friendly web experience.',
             ],
         },
     ],
