@@ -532,7 +532,7 @@ export const MY_EXPERIENCE = {
 
 export const MY_STATS = [
     {
-        value: '9 months',
+        value: '8 months',
         label: 'Industry Experience',
     },
     {
