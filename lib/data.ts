@@ -509,7 +509,7 @@ export const MY_EXPERIENCE = {
     roles: [
         {
             title: 'React/Next.js Developer',
-            duration: '27 May 2026 – 29 October 2026',
+            duration: '27 March 2026 – 29 October 2026',
             responsibilities: [
                 'Contributed to an HRM SaaS platform by implementing recruitment and applicant-tracking workflows, streamlining the hiring process.',
                 'Built product discovery, category-based browsing, cart, and wishlist features for a Beauty Products e-commerce platform, enhancing the shopping experience.',
@@ -522,7 +522,7 @@ export const MY_EXPERIENCE = {
 
 export const MY_STATS = [
     {
-        value: '5 months',
+        value: '7 months',
         label: 'Industry Experience',
     },
     {
