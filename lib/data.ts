@@ -509,12 +509,12 @@ export const MY_EXPERIENCE = {
     roles: [
         {
             title: 'React/Next.js Developer',
-            duration: '27 March 2026 – 29 October 2026',
+            duration: '27 Jan 2026 – 29 October 2026',
             responsibilities: [
                 'Contributed to an HRM SaaS platform by implementing recruitment and applicant-tracking workflows, streamlining the hiring process.',
                 'Built product discovery, category-based browsing, cart, and wishlist features for a Beauty Products e-commerce platform, enhancing the shopping experience.',
                 'Integrated application features with backend services and implemented MFA, magic-link authentication, RBAC, and secure session management.',
-                'Improved the UI, responsiveness, and overall user experience of the Fusobotics website, delivering a polished and user-friendly web experience.',
+                'Implemented appointment booking and consultation scheduling for a Doctor Appointment platform, simplifying patient access to healthcare consultations.',
             ],
         },
     ],
@@ -522,7 +522,7 @@ export const MY_EXPERIENCE = {
 
 export const MY_STATS = [
     {
-        value: '7 months',
+        value: '9 months',
         label: 'Industry Experience',
     },
     {
